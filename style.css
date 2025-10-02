@@ -1,0 +1,87 @@
+/* Reset básico para melhor controle */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #008000; /* Verde vibrante */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 5px solid #006400;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+.catalogo {
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap; /* Permite que os produtos quebrem linha */
+    justify-content: center;
+    gap: 30px; /* Espaço entre os produtos */
+}
+
+h2 {
+    width: 100%; /* O título ocupa toda a largura */
+    margin-bottom: 30px;
+    color: #008000;
+}
+
+.produto {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-5px); /* Efeito de elevação */
+}
+
+.produto img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.preco {
+    font-size: 1.5em;
+    color: #ff4500; /* Laranja vibrante para preço */
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.btn-comprar {
+    display: inline-block;
+    background-color: #008000;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+
+.btn-comprar:hover {
+    background-color: #006400;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 30px;
+}
